@@ -131,27 +131,7 @@ Before publishing the workbook as a final portfolio piece, the following correct
 
 ## Repository Structure
 
-```text
-Bank_Sales_Analytics_GitHub_Project/
-├── README.md
-├── data/
-│   └── Bank_Sales_Analysis_Workbook.xlsx
-├── dashboard/
-│   └── Bank_Sales_Dashboard.pdf
-├── documentation/
-│   ├── Bank_Sales_Project_Report.pdf
-│   └── Bank_Sales_Project_Report.docx
-└── images/
-    ├── dashboard_overview.png
-    ├── source_data_preview.png
-    ├── pivot_analysis_overview.png
-    ├── product_analysis_preview.png
-    ├── quarterly_revenue_trend.png
-    ├── revenue_by_category.png
-    ├── revenue_by_region.png
-    ├── revenue_by_sales_rep.png
-    └── revenue_by_payment_method.png
-```
+
 
 ## How to Use
 
